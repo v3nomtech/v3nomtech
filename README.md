@@ -195,11 +195,11 @@ motto       : "Think like the adversary. Hunt like the defender."
 <!-- KEV-START -->
 | CVE | Vendor / Product | Vulnerability | Added | Ransomware |
 |---|---|---|---|:---:|
-| [CVE-2026-52728](https://nvd.nist.gov/vuln/detail/CVE-2026-52728) | pluginsGLPI GenericObject | pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability | 2026-12-29 | — |
-| [CVE-2026-161211](https://nvd.nist.gov/vuln/detail/CVE-2026-161211) | Validator Nu.Validator | Validator Nu.Validator Improper Control of Generation of Code Vulnerability | 2026-12-29 | — |
-| [CVE-2026-149358](https://nvd.nist.gov/vuln/detail/CVE-2026-149358) | CAREL boss Supervisors | CAREL boss Supervisors Use of Weak Credentials Vulnerability | 2026-12-29 | — |
-| [CVE-2020-15175](https://nvd.nist.gov/vuln/detail/CVE-2020-15175) | GLPI Project / Teclib GLPI | Teclib GLPI Files or Directories Accessible to External Parties Vulnerability | 2026-12-29 | — |
-| [CVE-2026-155261](https://nvd.nist.gov/vuln/detail/CVE-2026-155261) | Rocket Software Rocket Terminal Emulator | Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability | 2026-12-28 | — |
+| [CVE-2026-94182](https://nvd.nist.gov/vuln/detail/CVE-2026-94182) | PaperCut PaperCut NG/MF | PaperCut NG/MF Weak Authentication Vulnerability | 2026-12-30 | — |
+| [CVE-2026-160619](https://nvd.nist.gov/vuln/detail/CVE-2026-160619) | PaperCut MF | PaperCut MF Deserialization of Untrusted Data Vulnerability | 2026-12-30 | — |
+| [CVE-2026-160618](https://nvd.nist.gov/vuln/detail/CVE-2026-160618) | PaperCut NG/MF | PaperCut MF External Control of File Name or Path Vulnerability | 2026-12-30 | — |
+| [CVE-2026-160616](https://nvd.nist.gov/vuln/detail/CVE-2026-160616) | PaperCut PaperCut NG/MF | PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability | 2026-12-30 | — |
+| [CVE-2026-149566](https://nvd.nist.gov/vuln/detail/CVE-2026-149566) | Broadcom VMware vCenter | Broadcom VMware vCenter OS Command Injection Vulnerability | 2026-12-30 | — |
 <!-- KEV-END -->
 
 ---
