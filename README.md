@@ -195,11 +195,11 @@ motto       : "Think like the adversary. Hunt like the defender."
 <!-- KEV-START -->
 | CVE | Vendor / Product | Vulnerability | Added | Ransomware |
 |---|---|---|---|:---:|
+| [CVE-2026-160777](https://nvd.nist.gov/vuln/detail/CVE-2026-160777) | Halo Service Solutions HaloPSA | Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability | 2026-12-31 | — |
 | [CVE-2026-94182](https://nvd.nist.gov/vuln/detail/CVE-2026-94182) | PaperCut PaperCut NG/MF | PaperCut NG/MF Weak Authentication Vulnerability | 2026-12-30 | — |
 | [CVE-2026-160619](https://nvd.nist.gov/vuln/detail/CVE-2026-160619) | PaperCut MF | PaperCut MF Deserialization of Untrusted Data Vulnerability | 2026-12-30 | — |
 | [CVE-2026-160618](https://nvd.nist.gov/vuln/detail/CVE-2026-160618) | PaperCut NG/MF | PaperCut MF External Control of File Name or Path Vulnerability | 2026-12-30 | — |
 | [CVE-2026-160616](https://nvd.nist.gov/vuln/detail/CVE-2026-160616) | PaperCut PaperCut NG/MF | PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability | 2026-12-30 | — |
-| [CVE-2026-149566](https://nvd.nist.gov/vuln/detail/CVE-2026-149566) | Broadcom VMware vCenter | Broadcom VMware vCenter OS Command Injection Vulnerability | 2026-12-30 | — |
 <!-- KEV-END -->
 
 ---
